@@ -2967,9 +2967,9 @@ img {
   }
 }
 .static-hero-s3 .hero-slider .slick-dots {
-  background: #F8F8F8;
+  /* background: #F8F8F8; */
   bottom: 0;
-  max-width: 400px;
+  max-width: 600px;
   height: 100px;
   line-height: 100px;
   overflow: hidden;
@@ -2987,46 +2987,48 @@ img {
   width: 80px;
   height: 100%;
   content: "";
-  background: #e4e4e4;
+  /* background: #e4e4e4; */
   border-radius: 100%;
 }
-.static-hero-s3 .hero-slider .slick-dots li button {
+/* .static-hero-s3 .hero-slider .slick-dots li button {
   width: 20px;
   height: 20px;
   padding: 5px;
   background: #625F71;
-}
+} */
 .static-hero-s3 .hero-slider .slick-dots li button::before {
   display: none;
 }
-.static-hero-s3 .hero-slider .slick-dots .slick-active button {
+/* .static-hero-s3 .hero-slider .slick-dots .slick-active button {
   width: 20px;
   height: 20px;
   background: #365cc5;
-}
+} */
 .static-hero-s3 .hero-slider .slick-arrow {
-  width: 40px;
+  width: 70px;
   height: 40px;
   line-height: 40px;
   text-align: center;
   padding: 0px;
   background: transparent;
-  border: 1px solid #545454;
+   border: 1px solid white; 
+   /* background-color: white;  */
   display: block;
   position: absolute;
-  left: 10px;
+  left: 350px;
   bottom: 25px;
   z-index: 1;
   cursor: pointer;
-  color: #545454;
+  color:white;
+
   transition: all 0.3s ease-in-out;
 }
 .static-hero-s3 .hero-slider .slick-arrow:hover {
-  border: 1px solid #FF5E14;
-  color: #FF5E14;
+  border: 1px solid white;
+  color:white;
 }
 .static-hero-s3 .hero-slider .ti-arrow-right {
-  left: 350px;
+  left: 450px;
 }
 .static-hero-s3 .slick-dotted.slick-slider {
   margin-bottom: 0px;
@@ -3367,7 +3369,7 @@ img {
 4. wpo-footer
 --------------------------------------------------------------*/
 .wpo-site-footer {
-  background: url(../bernd-dittrich-r1AIp7Vj3Mg-unsplash.jpg) center/cover no-repeat;
+  /* background: url(../bernd-dittrich-r1AIp7Vj3Mg-unsplash.jpg) center/cover no-repeat; */
   position: relative;
   font-size: 15px;
   overflow: hidden;
@@ -3417,7 +3419,7 @@ img {
 @media (max-width: 767px) {
   .wpo-site-footer .wpo-upper-footer .col {
     min-height: auto;
-    margin-bottom: 60px;
+    margin-bottom: 10px;
   }
 }
 .wpo-site-footer .widget-title {
@@ -9180,7 +9182,7 @@ img {
     .wpo-upper-footer .row {
         flex-direction: column !important;
         align-items: center !important;
-        gap: 20px !important;
+        gap: 0px !important;
     }
 
     .wpo-upper-footer .col {
