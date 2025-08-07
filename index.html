@@ -263,19 +263,19 @@
   </div>
 
   <div class="hero-slider">
-    <div class="item">
-      <div class="image">
-                        <img src="E:\VBI-15-07-master\assets\img\all-images\cargo-ship-sailing-through-ocean.jpg" style="height:800px;width:800px; object-fit: cover;" preload="auto"> 
+    <!-- <div class="item">
+      <div class="image"> -->
+                        <!-- <img src="E:\VBI-15-07-master\assets\img\all-images\cargo-ship-sailing-through-ocean.jpg" style="height:800px;width:800px; object-fit: cover;" preload="auto">  -->
 
         
 
         
         <!-- <img src="https://s3.wns.com/S3_5/Images/GenericHeaderBanner/DesktopImg/18660/3007/s-l-deep-dive_ocean-shipping_for-design_desktop.jpg" style="height: 930px; width: 930px; object-fit:cover;" preload="auto"> -->
-          <source src="2711306-uhd_3840_2160_24fps.mp4" type="video/mp4">
+          <!-- <source src="2711306-uhd_3840_2160_24fps.mp4" type="video/mp4"> -->
           <!-- Your browser does not support the video tag. -->
-        </video>
+        <!-- </video>
       </div>
-    </div>
+    </div> -->
 
     <div class="item">
       <div class="image">
@@ -324,13 +324,15 @@
     </div>
 </section>
 
-<!-- start of wpo-service-section -->
-<section class="wpo-service-section section-padding" style="padding-top: 60px; padding-bottom: 20px;margin-top: -80px;">
-    <div class="service-wrap"style="margin-right:-200px;">
-        <style>
+
+<style>
+
+
         .wpo-section-title {
-  text-align: center;
-  padding: 40px 20px;
+    width: 100%;
+  display: flex;
+  justify-content: center;
+  text-align: center;/
   
 }
 
@@ -338,6 +340,7 @@
   margin: 0;
   font-size: 32px;
   margin-left: -400px;
+  text-align: center;
 }
 
 .wpo-section-title h3 {
@@ -349,26 +352,105 @@
 
 /* Responsive Typography */
 @media (max-width: 600px) {
-  .wpo-section-title h2 {
+  /* .wpo-section-title h2 {
     font-size: 24px;
-  }
+    text-align: center;
+  } */
 
   .wpo-section-title h3 {
     font-size: 18px;
 
   }
 }
+
+
+.service-slider-wrapper {
+  overflow-x: auto;
+  white-space: nowrap;
+  padding: 20px 0;
+}
+
+.service-slider {
+  display: inline-flex;
+  gap: 20px;
+  padding-left: 20px;
+}
+
+.service-card {
+  flex: 0 0 auto;
+  width: 320px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: #fff;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.service-card .image img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.service-card .icon {
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  border-radius: 10px;
+  width: 60px;
+  height: 60px;
+  margin: 10px auto;
+}
+
+.service-card .icon img {
+  width: 40px;
+  height: 40px;
+}
+
+.service-card .content {
+  padding: 10px 15px 20px;
+}
+
+.service-card h2 {
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+.service-card p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Responsive tweaks */
+@media (min-width: 768px) {
+  .service-slider {
+    justify-content: center;
+  }
+}
+@media (max-width: 767px) {
+  .wpo-section-title {
+    text-align: center !important;
+  }
+
+  .wpo-section-title h2 {
+            margin-left: -310px;
+    display: inline-block;
+  }
+}
 </style>
+
+<!-- start of wpo-service-section -->
+<section class="wpo-service-section section-padding" style="padding-top: 20px; padding-bottom: 0px;margin-top: -80px; padding-left: 115px;">
+    <div class="service-wrap"style="margin-right:-200px;">
+
 <div class="wpo-section-title">
   <h2 style="color:black;">Our Services</h2> 
 <!-- <h3>Our Services</h3> -->
 </div>
         <!-- <style>
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      
-    }
 
     .wpo-section-title {
       text-align: center;
@@ -416,7 +498,7 @@
             <h2 >What We Offer</h2>
             <h3 >Our Services</h3>
         </div>  -->
-        <div class="service-slider owl-carousel" style="margin-left: -100px;">
+        <div class="service-slider owl-carousel" style="margin-left: -170px;">
 
             <div class="item">
                 <div class="image">
@@ -430,7 +512,7 @@
                         <img src="strategy.png" style="height:50px;width:50px;"alt="" style="max-width: 100%; max-height: 100%;">
                     </div>
                     <h2><a href="#link"> Demand Planning</a></h2>
-                    <p>Accurate demand forecasting is essential for optimizing inventory levels and production schedules.<br><br><br> </p>
+                    <p>Accurate demand forecasting is <br> essential for optimizing inventory levels and production schedules.<br><br><br> </p>
                 </div>
             </div>
 
@@ -447,7 +529,7 @@
                     </div>
                     <h2><a href="#link">Inventory Management
 </a></h2>
-                    <p>Effective inventory management ensures that the right products are available in the right quantities at the right locations.<br><br> </p>
+                    <p>Effective inventory management <br> ensures that the right products are available in the right quantities at the right locations.<br><br> </p>
                 </div>
             </div>
 
@@ -463,7 +545,7 @@
                         <img src="product-management.png" style="max-width: 100%; max-height: 100%;">
                     </div>
                     <h2><a href="#link">Supplier Management </a></h2>
-                    <p>Identifying and evaluating potential suppliers based on criteria such as price, quality, capacity, reputation, and compliance.<br><br></p>
+                    <p>Identifying and evaluating potential suppliers based on criteria such <br> as price, quality, capacity, reputation, <br> and compliance.<br><br></p>
                 </div>
             </div>
              <div class="item">
@@ -478,7 +560,7 @@
                         <img src="innovation.png" style="height:50px;width:50px;"alt="" style="max-width: 100%; max-height: 100%;">
                     </div>
                     <h2><a href="#link"> Technology Solutions</a></h2>
-                    <p>Harness the power of technology to optimize your supply chain operations. Our innovative technology solutions encompass TMS.<br><br> </p>
+                    <p>Harness the power of technology <br> to optimize your supply chain operations. Our innovative <br>technology solutions encompass <br> TMS.<br> </p>
                 </div>
             </div>
              <div class="item">
